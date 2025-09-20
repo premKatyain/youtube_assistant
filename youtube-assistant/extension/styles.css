@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; min-width: 320px; }
+.container { padding: 12px; }
+.muted { color: #666; font-size: 12px; margin-bottom: 8px; }
+textarea { width: 100%; box-sizing: border-box; margin-bottom: 8px; }
+.controls { display:flex; gap:8px; margin-bottom:8px; }
+button { padding:6px 10px; cursor:pointer; }
+.answer { background:#f7f7f7; padding:8px; border-radius:6px; min-height:60px; }

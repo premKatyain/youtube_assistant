@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube LLM Helper</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 10px;
+      width: 320px;
+    }
+    h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+    #videoId {
+      font-weight: bold;
+      color: #c4302b;
+    }
+    textarea {
+      width: 100%;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      background: #c4302b;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #a62a1f;
+    }
+    #answerBox {
+      margin-top: 10px;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background: #f9f9f9;
+      min-height: 50px;
+      white-space: pre-wrap;
+    }
+    .spinner {
+      border: 3px solid #f3f3f3;
+      border-top: 3px solid #c4302b;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      animation: spin 1s linear infinite;
+      margin: 10px auto;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    #history {
+      margin-top: 15px;
+      max-height: 150px;
+      overflow-y: auto;
+      font-size: 13px;
+    }
+    .qa {
+      margin-bottom: 10px;
+    }
+    .qa-question {
+      font-weight: bold;
+    }
+    .qa-answer {
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h3>YouTube LLM Helper</h3>
+  <div>Video ID: <span id="videoId">(loading...)</span></div>
+
+  <textarea id="questionInput" placeholder="Ask a question..."></textarea>
+  <button id="askBtn">Ask</button>
+
+  <div id="answerBox">Waiting for your question...</div>
+
+  <h4>History</h4>
+  <div id="history"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
